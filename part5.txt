@@ -1,0 +1,119 @@
+                <div class="detail-image"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMWUzYThhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM2I4MmY2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPlNtYXJ0cGhvbmUgUmVwYWlyPC90ZXh0Pjwvc3ZnPg==" alt="Smartphone Repair" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+    <!-- SERVICE DETAIL 2 -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="detail-grid reverse">
+                <div class="detail-content">
+                    <span class="price-tag">From $79</span>
+                    <h2>Laptop &amp; Computer Repair</h2>
+                    <p>Hardware and software repairs to get you running again.</p>
+                    <ul class="detail-list"><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> Keyboard and screen repair</li><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> SSD and RAM upgrades</li><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> Virus and malware removal</li><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> Overheating fixes</li></ul>
+                    <a href="#p-contact" class="btn btn-primary">Book Repair <i class="fas fa-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></i></a>
+                </div>
+                <div class="detail-image"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTM0ZTRhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGVhNWU5Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPkxhcHRvcCBSZXBhaXI8L3RleHQ+PC9zdmc+" alt="Laptop &amp; Computer Repair" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+    <!-- SERVICE DETAIL 3 -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="detail-grid">
+                <div class="detail-content">
+                    <span class="price-tag">From $59</span>
+                    <h2>Tablet &amp; iPad Repair</h2>
+                    <p>Careful repairs for tablets of every size.</p>
+                    <ul class="detail-list"><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> Glass replacement</li><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> Battery swaps</li><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> Button and port repair</li><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> Data recovery</li></ul>
+                    <a href="#p-contact" class="btn btn-primary">Book Repair <i class="fas fa-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></i></a>
+                </div>
+                <div class="detail-image"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMzEyZTgxIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjM2NmYxIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPlRhYmxldCBSZXBhaXI8L3RleHQ+PC9zdmc+" alt="Tablet &amp; iPad Repair" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <div class="overline"><i class="fas fa-tags" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><path d="M7 7h.01"/></svg></i> Pricing Plans</div>
+                <h2>Simple, Honest Pricing</h2>
+                <p>Choose the plan that fits your needs. No hidden fees.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    
+                    <h3>Basic Repair</h3>
+                    <div class="price">$49 <span>per service</span></div>
+                    <ul class="pricing-features"><li><i class="fas fa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Free diagnosis</li><li><i class="fas fa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Battery or port fix</li><li><i class="fas fa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>30-day warranty</li></ul>
+                    <a href="#p-contact" class="btn btn-outline">Get Started</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Most Popular</div>
+                    <h3>Standard Repair</h3>
+                    <div class="price">$99 <span>per service</span></div>
+                    <ul class="pricing-features"><li><i class="fas fa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Screen replacement</li><li><i class="fas fa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Same-day service</li><li><i class="fas fa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>90-day warranty</li></ul>
+                    <a href="#p-contact" class="btn btn-primary">Get Started</a>
+                </div>
+                <div class="pricing-card">
+                    
+                    <h3>Business Support</h3>
+                    <div class="price">$199 <span>per month</span></div>
+                    <ul class="pricing-features"><li><i class="fas fa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Priority service</li><li><i class="fas fa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>On-site visits</li><li><i class="fas fa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Dedicated technician</li></ul>
+                    <a href="#p-contact" class="btn btn-outline">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REPAIR PROCESS -->
+    <section class="process">
+        <div class="container">
+            <div class="section-header">
+                <div class="overline"><i class="fas fa-route" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg></i> How It Works</div>
+                <h2>Our Repair Process</h2>
+            </div>
+            <div class="process-steps">
+                <div class="step"><div class="step-number">1</div><h3>Diagnose</h3><p>We inspect your device for free.</p></div>
+                <div class="step"><div class="step-number">2</div><h3>Quote</h3><p>You get a clear price upfront.</p></div>
+                <div class="step"><div class="step-number">3</div><h3>Repair</h3><p>Our experts fix it with quality parts.</p></div>
+                <div class="step"><div class="step-number">4</div><h3>Return</h3><p>We test everything, then hand it back.</p></div>
+            </div>
+        </div>
+    </section>
+
+</div>
+<div id="p-blog">
+    <!-- PAGE HEADER -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="fade-in">TechFix Pro Blog</h1>
+            <p class="fade-in stagger-1">Repair tips, guides and industry news.</p>
+            <div class="breadcrumbs fade-in stagger-2"><a href="#home">Home</a> <i class="fas fa-chevron-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></i> Media <i class="fas fa-chevron-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></i> Blog</div>
+        </div>
+    </header>
+
+    <!-- BLOG -->
+    <section class="blog">
+        <div class="container blog-layout">
+            <div class="blog-main">
+                <div class="blog-grid">
+                    <!-- FEATURED ARTICLE -->
+                    <article class="blog-card featured">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMWUzYThhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM2I4MmY2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPkFydGljbGUgMTwvdGV4dD48L3N2Zz4=" alt="Illustration for the device lifespan guide" loading="lazy">
+                        <div class="blog-body">
+                            <span class="blog-category">Featured</span>
+                            <div class="blog-meta"><span>May 1, 2026</span><span>Daniel Grant</span><span>8 min read</span></div>
+                            <h3>The Complete Guide to Extending Your Device's Lifespan in 2026</h3>
+                            <p>Simple care habits, smart charging and timely repairs can add years to any phone or laptop.</p>
+                            <a href="#" class="read-more">Read Article <i class="fas fa-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTM0ZTRhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGVhNWU5Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPkFydGljbGUgMjwvdGV4dD48L3N2Zz4=" alt="Illustration for 5 Signs Your Phone Battery Needs Immediate Replacement" loading="lazy">
+                        <div class="blog-body">
+                            <span class="blog-category">Repair Tips</span>
+                            <div class="blog-meta"><span>May 2, 2026</span><span>5 min read</span></div>
+                            <h3>5 Signs Your Phone Battery Needs Immediate Replacement</h3>
+                            <p>Swollen cases and sudden shutdowns are warning signs.</p>

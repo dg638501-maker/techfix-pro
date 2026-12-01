@@ -1,0 +1,98 @@
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMzEyZTgxIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjM2NmYxIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPkFydGljbGUgMzwvdGV4dD48L3N2Zz4=" alt="Illustration for The Future of Right-to-Repair: What It Means for Consumers" loading="lazy">
+                        <div class="blog-body">
+                            <span class="blog-category">Industry</span>
+                            <div class="blog-meta"><span>April 28, 2026</span><span>6 min read</span></div>
+                            <h3>The Future of Right-to-Repair: What It Means for Consumers</h3>
+                            <p>New laws are changing how devices are fixed.</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMWUyOTNiIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjU5ZTBiIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPkFydGljbGUgNDwvdGV4dD48L3N2Zz4=" alt="Illustration for How to Prevent Laptop Overheating: A Technician's Guide" loading="lazy">
+                        <div class="blog-body">
+                            <span class="blog-category">Tips</span>
+                            <div class="blog-meta"><span>April 20, 2026</span><span>5 min read</span></div>
+                            <h3>How to Prevent Laptop Overheating: A Technician's Guide</h3>
+                            <p>Keep your laptop cool with a few simple habits.</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjU2M2ViIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPkFydGljbGUgNTwvdGV4dD48L3N2Zz4=" alt="Illustration for Data Recovery 101: What to Do When Your Device Fails" loading="lazy">
+                        <div class="blog-body">
+                            <span class="blog-category">Guide</span>
+                            <div class="blog-meta"><span>April 12, 2026</span><span>7 min read</span></div>
+                            <h3>Data Recovery 101: What to Do When Your Device Fails</h3>
+                            <p>Steps to take before you lose precious files.</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMWUzYThhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM2I4MmY2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPkFydGljbGUgNjwvdGV4dD48L3N2Zz4=" alt="Illustration for DIY vs Professional Screen Repair: When to Call the Experts" loading="lazy">
+                        <div class="blog-body">
+                            <span class="blog-category">Repair Tips</span>
+                            <div class="blog-meta"><span>April 5, 2026</span><span>4 min read</span></div>
+                            <h3>DIY vs Professional Screen Repair: When to Call the Experts</h3>
+                            <p>Know when a home fix is not worth the risk.</p>
+                            <a href="#" class="read-more">Read More <i class="fas fa-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <!-- STICKY SIDEBAR -->
+            <aside class="sidebar">
+                <div class="sidebar-widget">
+                    <h4>Categories</h4>
+                    <ul><li><a href="#"><i class="fas fa-folder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></i> Repair Tips <span>12</span></a></li><li><a href="#"><i class="fas fa-folder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></i> Industry News <span>8</span></a></li><li><a href="#"><i class="fas fa-folder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></i> Buying Guides <span>5</span></a></li><li><a href="#"><i class="fas fa-folder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></i> Company Updates <span>4</span></a></li><li><a href="#"><i class="fas fa-folder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></i> Troubleshooting <span>9</span></a></li></ul>
+                </div>
+                <div class="sidebar-widget">
+                    <h4>Popular Tags</h4>
+                    <div class="tag-cloud"><a href="#">iPhone</a><a href="#">Screen</a><a href="#">Battery</a><a href="#">Laptop</a><a href="#">Water Damage</a><a href="#">Data</a><a href="#">Android</a><a href="#">MacBook</a><a href="#">Tips</a><a href="#">Warranty</a></div>
+                </div>
+                <div class="sidebar-widget">
+                    <h4>Recent Posts</h4>
+                    <ul><li><a href="#"><i class="fas fa-chevron-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></i> 5 Signs Your Battery Needs Replacement</a></li><li><a href="#"><i class="fas fa-chevron-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></i> Right-to-Repair Legislation Update</a></li><li><a href="#"><i class="fas fa-chevron-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></i> Laptop Overheating Prevention</a></li><li><a href="#"><i class="fas fa-chevron-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></i> Data Recovery Best Practices</a></li></ul>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+</div>
+<div id="p-gallery">
+    <!-- PAGE HEADER -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="fade-in">Our Gallery</h1>
+            <p class="fade-in stagger-1">A look at our workshop, repairs and team.</p>
+            <div class="breadcrumbs fade-in stagger-2"><a href="#home">Home</a> <i class="fas fa-chevron-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></i> Media <i class="fas fa-chevron-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></i> Gallery</div>
+        </div>
+    </header>
+
+    <!-- GALLERY -->
+    <section class="gallery">
+        <div class="container">
+            <!-- radio buttons must come BEFORE the filters and the grid -->
+            <input type="radio" name="gallery-filter" id="filter-all" class="filter-radio" checked>
+            <input type="radio" name="gallery-filter" id="filter-workshop" class="filter-radio">
+            <input type="radio" name="gallery-filter" id="filter-repairs" class="filter-radio">
+            <input type="radio" name="gallery-filter" id="filter-team" class="filter-radio">
+            <div class="gallery-filters">
+                <label for="filter-all" class="filter-btn">All</label>
+                <label for="filter-workshop" class="filter-btn">Workshop</label>
+                <label for="filter-repairs" class="filter-btn">Repairs</label>
+                <label for="filter-team" class="filter-btn">Team</label>
+            </div>
+            <div class="gallery-grid">
+                <a href="#photo-1" class="gallery-item wide" data-category="workshop">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMWUzYThhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM2I4MmY2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPldvcmtzaG9wIEJlbmNoPC90ZXh0Pjwvc3ZnPg==" alt="Workshop Bench" loading="lazy">
+                    <div class="gallery-overlay"><h4>Workshop Bench</h4><span>Workshop</span><div class="zoom-icon"><i class="fas fa-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></div></div>
+                </a>
+                <a href="#photo-2" class="gallery-item" data-category="repairs">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTM0ZTRhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGVhNWU5Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPlNjcmVlbiBSZXBhaXI8L3RleHQ+PC9zdmc+" alt="Screen Repair" loading="lazy">
+                    <div class="gallery-overlay"><h4>Screen Repair</h4><span>Repairs</span><div class="zoom-icon"><i class="fas fa-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></i></div></div>
+                </a>
+                <a href="#photo-3" class="gallery-item" data-category="team">

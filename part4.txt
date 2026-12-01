@@ -1,0 +1,126 @@
+                </article>
+                <article class="news-card fade-in stagger-3">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMzEyZTgxIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjM2NmYxIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPkFydGljbGUgMzwvdGV4dD48L3N2Zz4=" alt="Illustration for How to Prevent Laptop Overheating" loading="lazy">
+                    <div class="news-body">
+                        <div class="news-meta"><span class="cat">Tips</span><span>Apr 20, 2026</span><span>5 min read</span></div>
+                        <h3>How to Prevent Laptop Overheating</h3>
+                        <p>Simple habits that keep your laptop cool and fast.</p>
+                        <a href="#p-blog" class="read-more">Read More <i class="fas fa-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Get Repair Tips in Your Inbox</h2>
+            <p>Join our newsletter for helpful guides and special offers.</p>
+            <form class="newsletter-form" action="#">
+                <label for="news-email" hidden>Email address</label>
+                <input type="email" id="news-email" name="email" placeholder="you@example.com" required>
+                <button type="submit" class="btn btn-white">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CLIENTS -->
+    <section class="clients">
+        <div class="container">
+            <h3>Trusted By</h3>
+            <div class="clients-grid">
+                <span class="client">AppleCare</span><span class="client">Microsoft</span><span class="client">Samsung</span><span class="client">Google</span><span class="client">Dell Pro</span><span class="client">Intel</span>
+            </div>
+        </div>
+    </section>
+
+<div id="p-about">
+    <!-- PAGE HEADER -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="fade-in">About TechFix Pro</h1>
+            <p class="fade-in stagger-1">A decade of repair work built on passion and precision.</p>
+            <div class="breadcrumbs fade-in stagger-2"><a href="#home">Home</a> <i class="fas fa-chevron-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></i> About</div>
+        </div>
+    </header>
+
+    <!-- OUR STORY -->
+    <section class="story">
+        <div class="container story-grid">
+            <div class="story-content">
+                <div class="overline"><i class="fas fa-book-open" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></i> Our Story</div>
+                <h2>From a Small Workshop to Industry Leaders</h2>
+                <p>TechFix Pro started in 2015 as a one-person garage shop run by our founder, Daniel Grant, who loved fixing things.</p>
+                <p>Today we are a team of 25+ technicians across four locations, serving homes and businesses with the same care as day one.</p>
+                <p>Every repair is backed by our 90-day warranty.</p>
+            </div>
+            <div class="story-image"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjU2M2ViIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI2NDAuMCIgY3k9IjEyMC4wIiByPSIxNTAuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjEyMC4wIiBjeT0iNTEwLjAiIHI9IjE4MC4wIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjA2Ii8+PHRleHQgeD0iNTAlIiB5PSI1MiUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjY2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIwLjkiPk91ciBXb3Jrc2hvcDwvdGV4dD48L3N2Zz4=" alt="Our workshop" loading="lazy"></div>
+        </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat-item"><span class="number">15K+</span><span class="label">Devices Repaired</span></div>
+            <div class="stat-item"><span class="number">25+</span><span class="label">Expert Technicians</span></div>
+            <div class="stat-item"><span class="number">4</span><span class="label">Service Locations</span></div>
+            <div class="stat-item"><span class="number">99%</span><span class="label">Customer Satisfaction</span></div>
+        </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="values">
+        <div class="container">
+            <div class="section-header">
+                <div class="overline"><i class="fas fa-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></i> Our Values</div>
+                <h2>What Drives Us</h2>
+                <p>The principles behind every repair we do.</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card"><div class="value-icon"><i class="fas fa-handshake" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></i></div><h3>Integrity</h3><p>Honest diagnostics and transparent pricing.</p></div>
+                <div class="value-card"><div class="value-icon"><i class="fas fa-award" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg></i></div><h3>Quality</h3><p>Genuine or OEM-equivalent parts only.</p></div>
+                <div class="value-card"><div class="value-icon"><i class="fas fa-bolt" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></i></div><h3>Speed</h3><p>Most common repairs finished the same day.</p></div>
+                <div class="value-card"><div class="value-icon"><i class="fas fa-users" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></i></div><h3>Community</h3><p>Local trust built one repair at a time.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team">
+        <div class="container">
+            <div class="section-header">
+                <div class="overline"><i class="fas fa-user-friends" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></i> The Team</div>
+                <h2>Meet Our Experts</h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-card"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjcwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMWUzYThhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM2I4MmY2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSI3MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI0ODAuMCIgY3k9IjE0MC4wIiByPSIxNzUuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjkwLjAiIGN5PSI1OTUuMCIgcj0iMjEwLjAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMDYiLz48dGV4dCB4PSI1MCUiIHk9IjUyJSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNzciIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuOSI+RGFuaWVsIEdyYW50PC90ZXh0Pjwvc3ZnPg==" alt="Portrait of Daniel Grant" loading="lazy"><h3>Daniel Grant</h3><span>Founder &amp; Lead Technician</span></div>
+                <div class="team-card"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjcwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTM0ZTRhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGVhNWU5Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSI3MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI0ODAuMCIgY3k9IjE0MC4wIiByPSIxNzUuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjkwLjAiIGN5PSI1OTUuMCIgcj0iMjEwLjAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMDYiLz48dGV4dCB4PSI1MCUiIHk9IjUyJSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNzciIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuOSI+TWFyaWEgU2FudG9zPC90ZXh0Pjwvc3ZnPg==" alt="Portrait of Maria Santos" loading="lazy"><h3>Maria Santos</h3><span>Senior Phone Specialist</span></div>
+                <div class="team-card"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjcwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMzEyZTgxIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjM2NmYxIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSI3MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI0ODAuMCIgY3k9IjE0MC4wIiByPSIxNzUuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjkwLjAiIGN5PSI1OTUuMCIgcj0iMjEwLjAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMDYiLz48dGV4dCB4PSI1MCUiIHk9IjUyJSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNzciIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuOSI+RGF2aWQgUGFyazwvdGV4dD48L3N2Zz4=" alt="Portrait of David Park" loading="lazy"><h3>David Park</h3><span>Laptop &amp; PC Expert</span></div>
+                <div class="team-card"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNzAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjcwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMWUyOTNiIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjU5ZTBiIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSI3MDAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI0ODAuMCIgY3k9IjE0MC4wIiByPSIxNzUuMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC4wOCIvPjxjaXJjbGUgY3g9IjkwLjAiIGN5PSI1OTUuMCIgcj0iMjEwLjAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMDYiLz48dGV4dCB4PSI1MCUiIHk9IjUyJSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNzciIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuOSI+TGlzYSBXb25nPC90ZXh0Pjwvc3ZnPg==" alt="Portrait of Lisa Wong" loading="lazy"><h3>Lisa Wong</h3><span>Customer Experience Lead</span></div>
+            </div>
+        </div>
+    </section>
+
+</div>
+<div id="p-services">
+    <!-- PAGE HEADER -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="fade-in">Our Services</h1>
+            <p class="fade-in stagger-1">Expert repairs for every device, at honest prices.</p>
+            <div class="breadcrumbs fade-in stagger-2"><a href="#home">Home</a> <i class="fas fa-chevron-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></i> Services</div>
+        </div>
+    </header>
+
+    <!-- SERVICE DETAIL 1 -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="detail-grid">
+                <div class="detail-content">
+                    <span class="price-tag">From $49</span>
+                    <h2>Smartphone Repair</h2>
+                    <p>Fast, reliable fixes for all major phone brands.</p>
+                    <ul class="detail-list"><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> Cracked screen replacement</li><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> Battery replacement</li><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> Charging port repair</li><li><i class="fas fa-check-circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></i> Water damage recovery</li></ul>
+                    <a href="#p-contact" class="btn btn-primary">Book Repair <i class="fas fa-arrow-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></i></a>
+                </div>
